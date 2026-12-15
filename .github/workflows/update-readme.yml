@@ -1,0 +1,43 @@
+name: 自动更新教程索引
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "articles/**"
+      - "scripts/update_index.py"
+      - ".github/workflows/update-readme.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-readme-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 生成 README 索引
+        run: python scripts/update_index.py
+
+      - name: 提交 README 更新
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "README 无需更新"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs: 自动更新教程索引"
+          git push
