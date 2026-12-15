@@ -109,7 +109,7 @@ def category_sort_key(category: str) -> tuple[int, str]:
 
 def build_readme() -> str:
     grouped: dict[str, list[dict[str, str]]] = {}
-    discovered: set[str] = set(CATEGORY_ORDER)
+    discovered: set[str] = set()
     if ARTICLES_DIR.exists():
         discovered.update(
             path.name
