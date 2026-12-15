@@ -109,7 +109,13 @@ def category_sort_key(category: str) -> tuple[int, str]:
 
 def build_readme() -> str:
     grouped: dict[str, list[dict[str, str]]] = {}
+    discovered: set[str] = set(CATEGORY_ORDER)
     if ARTICLES_DIR.exists():
+        discovered.update(
+            path.name
+            for path in ARTICLES_DIR.iterdir()
+            if path.is_dir() and not path.name.startswith(".")
+        )
         for path in sorted(ARTICLES_DIR.rglob("*.md")):
             if path.name.lower() == "readme.md" or any(
                 part.startswith(".") for part in path.parts
@@ -152,7 +158,10 @@ def build_readme() -> str:
             "3. 提交并推送到 `main`，GitHub Actions 会自动更新本页目录。",
             "",
             "当前栏目："
-            + "、".join(f"`{category}`" for category in CATEGORY_ORDER)
+            + "、".join(
+                f"`{category}`"
+                for category in sorted(discovered, key=category_sort_key)
+            )
             + "。",
             "",
             "## 关于器灵AI",
