@@ -41,5 +41,5 @@
 
 器灵AI面向内容创作者、运营团队和开发者，提供 AI 软件、Skills、开放 API 与实战教程。
 
-- 官网：<https://toolsoul.daniu7.cn>
-- 开放 API：<https://toolsoul.daniu7.cn/apis>
+- 官网：<https://daniu7.cn>
+- 开放 API：<https://daniu7.cn/apis>
