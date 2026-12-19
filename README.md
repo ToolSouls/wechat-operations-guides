@@ -51,10 +51,12 @@
 - [器灵AI 头条自媒体 AI 写作工作流：Skill 安装与开放 API 调用说明](<./articles/教程/器灵AI 头条自媒体 AI 写作工作流：Skill 安装与开放 API 调用说明.md>)
   - 本仓库主要说明的是，如何把器灵AI的内容工具串联成一条可执行的头条号图文生产流程，其中会涉及找选题、生成初稿、降低AI痕迹以及发布前检查等环节。文中所涉及的…
 
-### 部署教程（1）
+### 部署教程（2）
 
 - [career-ops 部署教程：npx 初始化与 Docker Compose 运行本地 AI 求职代理](<./articles/部署教程/career-ops 部署教程：npx 初始化与 Docker Compose 运行本地 AI 求职代理.md>)
   - career-ops 是一个开源的 AI 求职代理，能够在 Claude Code、Codex 这类本地 AI CLI 环境中运行起来。它会依据你的 CV…
+- [last30days-skill 部署指南：Agent Skills 安装与配置](<./articles/部署教程/last30days-skill 部署指南：Agent Skills 安装与配置.md>)
+  - last30days-skill 是一个用 Python 编写的 AI Agent 技能，主要用于在 Reddit、X、YouTube、TikTok、Hac…
 
 ## 如何新增文章
 
