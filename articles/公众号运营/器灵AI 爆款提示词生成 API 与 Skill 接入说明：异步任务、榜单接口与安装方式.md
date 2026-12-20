@@ -17,7 +17,7 @@
 关于调用地址这一项，具体内容如下：
 
 ```
-POST https://toolsoul.daniu7.cn/api/v1/open/tasks
+POST https://daniu7.cn/api/v1/open/tasks
 ```
 
 请求头：
@@ -43,7 +43,7 @@ x-api-key: $QILING_API_KEY
 ### 2. 查询异步结果
 
 ```
-GET https://toolsoul.daniu7.cn/api/v1/open/tasks/{task_id}
+GET https://daniu7.cn/api/v1/open/tasks/{task_id}
 ```
 
 在请求头当中，同样也包含了相应的内容：
@@ -59,7 +59,7 @@ x-api-key: $QILING_API_KEY
 公众号阅读增长相关的榜单情况如下：
 
 ```
-POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_reading_growth_rank
+POST https://daniu7.cn/api/v1/open/call/wechat_reading_growth_rank
 ```
 
 请求头：
@@ -77,7 +77,7 @@ x-api-key: $QILING_API_KEY
 公众号原创爆款榜单这一内容，在此阶段进行相应的呈现。
 
 ```
-POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_original_hits_rank
+POST https://daniu7.cn/api/v1/open/call/wechat_original_hits_rank
 ```
 
 请求头部分：
@@ -95,7 +95,7 @@ x-api-key: $QILING_API_KEY
 公众号上阅读量达到10W+的文章推荐：
 
 ```
-POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_10w_articles
+POST https://daniu7.cn/api/v1/open/call/wechat_10w_articles
 ```
 
 请求头：
@@ -177,7 +177,7 @@ Skill 标识：
 ### 爆款提示词生成（异步）
 
 ```bash
-curl -X POST https://toolsoul.daniu7.cn/api/v1/open/tasks \
+curl -X POST https://daniu7.cn/api/v1/open/tasks \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
@@ -192,28 +192,28 @@ curl -X POST https://toolsoul.daniu7.cn/api/v1/open/tasks \
 ### 查询异步任务
 
 ```bash
-curl -X GET https://toolsoul.daniu7.cn/api/v1/open/tasks/{task_id} \
+curl -X GET https://daniu7.cn/api/v1/open/tasks/{task_id} \
   -H "x-api-key: $QILING_API_KEY"
 ```
 
 ### 榜单接口（同步）
 
 ```bash
-curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_reading_growth_rank \
+curl -X POST https://daniu7.cn/api/v1/open/call/wechat_reading_growth_rank \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"rankDate": "2026-11-29", "pageNum": 1, "pageSize": 20}'
 ```
 
 ```bash
-curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_original_hits_rank \
+curl -X POST https://daniu7.cn/api/v1/open/call/wechat_original_hits_rank \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"type": "知识百科", "startDate": "2026-11-29", "endDate": "2026-11-30", "pageNum": 1, "pageSize": 20}'
 ```
 
 ```bash
-curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_10w_articles \
+curl -X POST https://daniu7.cn/api/v1/open/call/wechat_10w_articles \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"type": "知识百科", "startDate": "2026-11-29", "endDate": "2026-11-30", "pageNum": 1, "pageSize": 20}'
@@ -230,11 +230,11 @@ curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_10w_articles \
 
 ## 官方资源
 
-- 这里提供一个用于生成爆款提示词的 API 接口链接：https://toolsoul.daniu7.cn/apis?api=viral_prompt_generate
+- 这里提供一个用于生成爆款提示词的 API 接口链接：https://daniu7.cn/apis?api=viral_prompt_generate
 - 在公众号阅读增长榜单 API 这一项上，可以通过相应的链接进行查看和访问。
-- [公众号原创爆款榜单 API](https://toolsoul.daniu7.cn/apis?api=wechat_original_hits_rank) 这一接口可在相关场景中用于获取相应的榜单数据。
+- [公众号原创爆款榜单 API](https://daniu7.cn/apis?api=wechat_original_hits_rank) 这一接口可在相关场景中用于获取相应的榜单数据。
 - 这里提供的是公众号10W+文章推荐API的链接。
-- 这里提供一个公众号爆款提示词 Skill 的相关链接：https://toolsoul.daniu7.cn/skills/qiling-wechat-viral-prompt
+- 这里提供一个公众号爆款提示词 Skill 的相关链接：https://daniu7.cn/skills/qiling-wechat-viral-prompt
 
 建议可以先借助榜单接口，把近期同一赛道中表现较为突出的文章筛选出来，从中挑出 1～3 篇，提交给爆款提示词生成接口进行相应的拆解，之后再把这些返回的提示词应用到日常的写作流程当中。
 

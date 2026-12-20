@@ -21,7 +21,7 @@
 在请求方式上使用 POST，结果会同步返回，因此不需要对 `task_id` 进行保存。
 
 ```bash
-curl -X POST "https://toolsoul.daniu7.cn/api/v1/open/call/xhs_dark_horse_notes" \
+curl -X POST "https://daniu7.cn/api/v1/open/call/xhs_dark_horse_notes" \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"category": "综合全部", "rankDate": "2026-11-29", "pageNum": 1, "pageSize": 20}'
@@ -38,7 +38,7 @@ curl -X POST "https://toolsoul.daniu7.cn/api/v1/open/call/xhs_dark_horse_notes" 
 公众号阅读增长榜单这一块的内容如下：
 
 ```bash
-curl -X POST "https://toolsoul.daniu7.cn/api/v1/open/call/wechat_reading_growth_rank" \
+curl -X POST "https://daniu7.cn/api/v1/open/call/wechat_reading_growth_rank" \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"rankDate": "2026-11-29", "pageNum": 1, "pageSize": 20}'
@@ -47,7 +47,7 @@ curl -X POST "https://toolsoul.daniu7.cn/api/v1/open/call/wechat_reading_growth_
 公众号原创爆款榜单这一部分的内容如下：
 
 ```bash
-curl -X POST "https://toolsoul.daniu7.cn/api/v1/open/call/wechat_original_hits_rank" \
+curl -X POST "https://daniu7.cn/api/v1/open/call/wechat_original_hits_rank" \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"type": "知识百科", "startDate": "2026-11-29", "endDate": "2026-11-30", "pageNum": 1, "pageSize": 20}'
@@ -58,7 +58,7 @@ curl -X POST "https://toolsoul.daniu7.cn/api/v1/open/call/wechat_original_hits_r
 提交任务这一环节，主要是把相应的任务内容进行提交。
 
 ```bash
-curl -X POST "https://toolsoul.daniu7.cn/api/v1/open/tasks" \
+curl -X POST "https://daniu7.cn/api/v1/open/tasks" \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"endpoint": "viral_prompt_generate", "article_1": "在这里粘贴第一篇完整参考文章，正文前保留标题，长度 300～5000 字符。", "options": {"platform": "wechat"}}'
@@ -67,7 +67,7 @@ curl -X POST "https://toolsoul.daniu7.cn/api/v1/open/tasks" \
 需要把返回的 `task_id` 保存下来，之后再依据这个 `task_id` 去查询相应的结果。
 
 ```bash
-curl -X GET "https://toolsoul.daniu7.cn/api/v1/open/tasks/{task_id}" \
+curl -X GET "https://daniu7.cn/api/v1/open/tasks/{task_id}" \
   -H "x-api-key: $QILING_API_KEY"
 ```
 
@@ -95,10 +95,10 @@ curl -X GET "https://toolsoul.daniu7.cn/api/v1/open/tasks/{task_id}" \
 
 ## 官方资源
 
-- 小红书黑马爆文榜接口的相关详情可以通过以下链接进行查看：https://toolsoul.daniu7.cn/apis?api=xhs_dark_horse_notes
-- 关于爆款提示词生成接口的详细信息，可以查看以下链接：https://toolsoul.daniu7.cn/apis?api=viral_prompt_generate
-- 公众号阅读增长榜单接口的相关详情，可以通过以下链接进行查看：https://toolsoul.daniu7.cn/apis?api=wechat_reading_growth_rank
-- 公众号原创爆款榜单接口的详细情况，可以通过以下链接进行查看：https://toolsoul.daniu7.cn/apis?api=wechat_original_hits_rank
+- 小红书黑马爆文榜接口的相关详情可以通过以下链接进行查看：https://daniu7.cn/apis?api=xhs_dark_horse_notes
+- 关于爆款提示词生成接口的详细信息，可以查看以下链接：https://daniu7.cn/apis?api=viral_prompt_generate
+- 公众号阅读增长榜单接口的相关详情，可以通过以下链接进行查看：https://daniu7.cn/apis?api=wechat_reading_growth_rank
+- 公众号原创爆款榜单接口的详细情况，可以通过以下链接进行查看：https://daniu7.cn/apis?api=wechat_original_hits_rank
 
 如果需要对接口参数以及返回字段进行进一步了解，可以查看前面所提到的官方接口详情页。
 

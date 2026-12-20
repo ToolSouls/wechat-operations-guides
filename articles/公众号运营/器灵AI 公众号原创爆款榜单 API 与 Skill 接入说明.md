@@ -20,7 +20,7 @@
 接口采用的是同步调用这种方式，在请求头当中需要携带 `x-api-key`。把 `$QILING_API_KEY` 替换为你自己的密钥就可以了。
 
 ```bash
-curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_original_hits_rank \
+curl -X POST https://daniu7.cn/api/v1/open/call/wechat_original_hits_rank \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"type": "知识百科", "startDate": "2026-11-29", "endDate": "2026-11-30", "pageNum": 1, "pageSize": 20}'
@@ -33,7 +33,7 @@ curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_original_hits_ra
 ### 2. 调用公众号10W+文章推荐 API
 
 ```bash
-curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_10w_articles \
+curl -X POST https://daniu7.cn/api/v1/open/call/wechat_10w_articles \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"type": "知识百科", "startDate": "2026-11-29", "endDate": "2026-11-30", "pageNum": 1, "pageSize": 20}'
@@ -42,7 +42,7 @@ curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_10w_articles \
 ### 3. 调用公众号阅读增长榜单 API
 
 ```bash
-curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_reading_growth_rank \
+curl -X POST https://daniu7.cn/api/v1/open/call/wechat_reading_growth_rank \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"rankDate": "2026-11-29", "pageNum": 1, "pageSize": 20}'
@@ -53,7 +53,7 @@ curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_reading_growth_r
 在这一步中，需要先向异步任务地址发送 POST 请求，请求头中仍然带上 `x-api-key: $QILING_API_KEY`，并在请求体里写入 `endpoint` 和 `article_1` 等相关字段：
 
 ```bash
-curl -X POST https://toolsoul.daniu7.cn/api/v1/open/tasks \
+curl -X POST https://daniu7.cn/api/v1/open/tasks \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"endpoint": "viral_prompt_generate", "article_1": "在这里粘贴第一篇完整参考文章，正文前保留标题，长度 300～5000 字符。", "options": {"platform": "wechat"}}'
@@ -62,7 +62,7 @@ curl -X POST https://toolsoul.daniu7.cn/api/v1/open/tasks \
 在把返回的 task_id 保存下来之后，可以通过 GET 请求来查询相应的结果：
 
 ```bash
-curl -X GET https://toolsoul.daniu7.cn/api/v1/open/tasks/{task_id} \
+curl -X GET https://daniu7.cn/api/v1/open/tasks/{task_id} \
   -H "x-api-key: $QILING_API_KEY"
 ```
 
@@ -87,11 +87,11 @@ curl -X GET https://toolsoul.daniu7.cn/api/v1/open/tasks/{task_id} \
 
 ## 官方资源
 
-- 公众号原创爆款榜单接口的详情信息，可以通过以下链接进行查看：https://toolsoul.daniu7.cn/apis?api=wechat_original_hits_rank
-- 公众号10W+文章推荐接口的详情，可以查看以下链接：https://toolsoul.daniu7.cn/apis?api=wechat_10w_articles
-- 公众号阅读增长榜单接口的相关详情可以通过以下链接进行查看：https://toolsoul.daniu7.cn/apis?api=wechat_reading_growth_rank
-- 爆款提示词生成接口的相关详情，可以通过以下链接进行查看：https://toolsoul.daniu7.cn/apis?api=viral_prompt_generate
-- 与之相对应的 Skill 页面如下：https://toolsoul.daniu7.cn/skills/qiling-wechat-original-viral-rank
+- 公众号原创爆款榜单接口的详情信息，可以通过以下链接进行查看：https://daniu7.cn/apis?api=wechat_original_hits_rank
+- 公众号10W+文章推荐接口的详情，可以查看以下链接：https://daniu7.cn/apis?api=wechat_10w_articles
+- 公众号阅读增长榜单接口的相关详情可以通过以下链接进行查看：https://daniu7.cn/apis?api=wechat_reading_growth_rank
+- 爆款提示词生成接口的相关详情，可以通过以下链接进行查看：https://daniu7.cn/apis?api=viral_prompt_generate
+- 与之相对应的 Skill 页面如下：https://daniu7.cn/skills/qiling-wechat-original-viral-rank
 
 在接下来的过程中，可以先选择一个分类和一个日期范围，借助同步接口开展一次榜单查询，观察返回结构是否与预期相符，再据此决定是否接入周期性任务，或改用相应的 Skill。
 

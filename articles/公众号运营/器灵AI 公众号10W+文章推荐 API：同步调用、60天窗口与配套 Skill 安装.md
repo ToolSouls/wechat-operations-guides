@@ -10,12 +10,12 @@
 - 在官网公开的价格信息中，单次费用为¥0.10；同时公开的免费额度为1次。
 - 单次查询所涵盖的日期跨度是有一个限制的，即不能超过 60 天；一旦超过这一范围，就需要将查询拆分成多次来进行相应的调用。
 - 接口标识为 `wechat_10w_articles`。
-- 官方文档的地址为：https://toolsoul.daniu7.cn/apis?api=wechat_10w_articles
+- 官方文档的地址为：https://daniu7.cn/apis?api=wechat_10w_articles
 
 同系列中还存在另外两个相关接口，可以根据实际需要来进行相应的配合使用：
 
-- 公众号阅读增长榜单方面，可以按照日期来获取相应的阅读增长榜单，每次费用为¥0.12，其中包含1次免费额度，相关文档见 https://toolsoul.daniu7.cn/apis?api=wechat_reading_growth_rank
-- 公众号原创爆款榜单：这一功能可以获取公众号原创爆款文章榜单，每次使用需要¥0.10，并且有1次免费额度，相关文档见 https://toolsoul.daniu7.cn/apis?api=wechat_original_hits_rank
+- 公众号阅读增长榜单方面，可以按照日期来获取相应的阅读增长榜单，每次费用为¥0.12，其中包含1次免费额度，相关文档见 https://daniu7.cn/apis?api=wechat_reading_growth_rank
+- 公众号原创爆款榜单：这一功能可以获取公众号原创爆款文章榜单，每次使用需要¥0.10，并且有1次免费额度，相关文档见 https://daniu7.cn/apis?api=wechat_original_hits_rank
 
 ## 使用步骤
 
@@ -26,7 +26,7 @@
 ### 2. 发起 POST 请求
 
 ```bash
-curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_10w_articles \
+curl -X POST https://daniu7.cn/api/v1/open/call/wechat_10w_articles \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"type": "知识百科", "startDate": "2026-11-29", "endDate": "2026-11-30", "pageNum": 1, "pageSize": 20}'
@@ -49,7 +49,7 @@ curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_10w_articles \
 下面给出公众号阅读增长榜单接口的调用示例，其中请求体使用 `rankDate` 字段进行相应的传参。
 
 ```bash
-curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_reading_growth_rank \
+curl -X POST https://daniu7.cn/api/v1/open/call/wechat_reading_growth_rank \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"rankDate": "2026-11-29", "pageNum": 1, "pageSize": 20}'
@@ -58,7 +58,7 @@ curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_reading_growth_r
 公众号原创爆款榜单接口的调用示例，具体说明如下：
 
 ```bash
-curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_original_hits_rank \
+curl -X POST https://daniu7.cn/api/v1/open/call/wechat_original_hits_rank \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"type": "知识百科", "startDate": "2026-11-29", "endDate": "2026-11-30", "pageNum": 1, "pageSize": 20}'
@@ -77,7 +77,7 @@ curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_original_hits_ra
 - 标签方面涉及热榜、公众号、爆款、自媒体运营、选题策划以及标题生成等相关内容。
 - 当前版本为 1.0.8。
 - 该用途在于按内容分类以及日期来获取公众号 10W+ 阅读文章的相关推荐，单次时间跨度不超过 60 天，从而把查找指定分类的 10W+ 文章、开展标题和选题对标这项工作，做成可以直接执行的工作流。
-- 关于具体详情，可以查阅以下链接：https://toolsoul.daniu7.cn/skills/qiling-wechat-10w-plus-articles
+- 关于具体详情，可以查阅以下链接：https://daniu7.cn/skills/qiling-wechat-10w-plus-articles
 
 ### 公众号阅读增长榜｜公众号爆文查询｜选题分析 · 器灵AI
 
@@ -86,7 +86,7 @@ curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_original_hits_ra
 - 这些标签所涉及的内容，主要涵盖了热榜、公众号、选题策划以及自媒体运营等相关方面。
 - 当前所处的版本为 1.0.8。
 - 该用途在于按照日期来获取公众号阅读增长的相关榜单，从而找出近期在阅读表现方面较为突出的文章。
-- 相关详情可以通过以下链接进行查看：https://toolsoul.daniu7.cn/skills/qiling-wechat-reading-growth-rank
+- 相关详情可以通过以下链接进行查看：https://daniu7.cn/skills/qiling-wechat-reading-growth-rank
 
 ### 公众号原创爆款榜｜原创文章榜单｜爆款选题 · 器灵AI
 

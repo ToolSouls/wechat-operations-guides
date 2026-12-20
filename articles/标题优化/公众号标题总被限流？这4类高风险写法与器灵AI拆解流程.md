@@ -68,7 +68,7 @@ Skill 的标识为：
 该接口用于异步任务的查询工作，其相应的调用地址如下：
 
 ```
-POST https://toolsoul.daniu7.cn/api/v1/open/tasks
+POST https://daniu7.cn/api/v1/open/tasks
 ```
 
 请求头：
@@ -100,7 +100,7 @@ GET /api/v1/open/tasks/{task_id}
 | 项目 | 说明 |
 | --- | --- |
 | 接口标识 | `viral_prompt_generate` |
-| 调用地址 | `POST https://toolsoul.daniu7.cn/api/v1/open/tasks` |
+| 调用地址 | `POST https://daniu7.cn/api/v1/open/tasks` |
 | 鉴权头 | `x-api-key: $QILING_API_KEY` |
 | 参考文章 | `article_1` 等，提交 1～3 篇，正文前保留标题，长度 300～3000 字符 |
 | 目标平台 | `options.platform`，示例中为 `wechat` |
@@ -127,7 +127,7 @@ Skill 的标识信息为：
 接口是以同步方式返回结果的，调用地址如下：
 
 ```
-POST https://toolsoul.daniu7.cn/api/v1/open/call/douyin_daily_popular_videos
+POST https://daniu7.cn/api/v1/open/call/douyin_daily_popular_videos
 ```
 
 请求头这一项：

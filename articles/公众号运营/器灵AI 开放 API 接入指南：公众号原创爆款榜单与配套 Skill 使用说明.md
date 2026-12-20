@@ -22,7 +22,7 @@
 调用地址如下：
 
 ```
-POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_original_hits_rank
+POST https://daniu7.cn/api/v1/open/call/wechat_original_hits_rank
 ```
 
 请求头：
@@ -54,7 +54,7 @@ x-api-key: $QILING_API_KEY
 调用地址如下：
 
 ```
-POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_10w_articles
+POST https://daniu7.cn/api/v1/open/call/wechat_10w_articles
 ```
 
 请求头以及请求体的结构，与原创爆款榜单保持一致，请求体的示例如下所示：
@@ -78,7 +78,7 @@ POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_10w_articles
 在调用地址这一方面：
 
 ```
-POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_reading_growth_rank
+POST https://daniu7.cn/api/v1/open/call/wechat_reading_growth_rank
 ```
 
 请求头方面：
@@ -106,7 +106,7 @@ x-api-key: $QILING_API_KEY
 调用地址方面：
 
 ```
-POST https://toolsoul.daniu7.cn/api/v1/open/call/zhihu_hot_search
+POST https://daniu7.cn/api/v1/open/call/zhihu_hot_search
 ```
 
 请求头这一部分的内容，在这里先做相应的说明。
@@ -151,12 +151,12 @@ x-api-key: $QILING_API_KEY
 
 ## 官方资源
 
-- 这里提供一个公众号原创爆款榜单的 API 接口，链接为：[公众号原创爆款榜单 API](https://toolsoul.daniu7.cn/apis?api=wechat_original_hits_rank)。
-- 这里提供的是公众号10W+文章推荐 API 的相应链接：https://toolsoul.daniu7.cn/apis?api=wechat_10w_articles
+- 这里提供一个公众号原创爆款榜单的 API 接口，链接为：[公众号原创爆款榜单 API](https://daniu7.cn/apis?api=wechat_original_hits_rank)。
+- 这里提供的是公众号10W+文章推荐 API 的相应链接：https://daniu7.cn/apis?api=wechat_10w_articles
 - 这里提供的是公众号阅读增长榜单 API 的访问链接，可以通过该链接进行相应的查看与使用。
-- 这里提供一个知乎搜索热点 API 的链接，地址是 https://toolsoul.daniu7.cn/apis?api=zhihu_hot_search，可供有相关需求的人进行查看和使用
-- 这里提供的是公众号原创爆款榜 Skill 的链接地址：[公众号原创爆款榜 Skill](https://toolsoul.daniu7.cn/skills/qiling-wechat-original-viral-rank)。
-- 这里提供一个链接，指向公众号10W+文章Skill，地址为https://toolsoul.daniu7.cn/skills/qiling-wechat-10w-plus-articles，可供参考和了解相关内容
+- 这里提供一个知乎搜索热点 API 的链接，地址是 https://daniu7.cn/apis?api=zhihu_hot_search，可供有相关需求的人进行查看和使用
+- 这里提供的是公众号原创爆款榜 Skill 的链接地址：[公众号原创爆款榜 Skill](https://daniu7.cn/skills/qiling-wechat-original-viral-rank)。
+- 这里提供一个链接，指向公众号10W+文章Skill，地址为https://daniu7.cn/skills/qiling-wechat-10w-plus-articles，可供参考和了解相关内容
 - 公众号阅读增长榜这一技能 最近这段时间，我一直在思考一件事情，就是公众号的阅读量究竟要怎么样才能够提升上去。这里所说的并不是依靠投放流量、购买曝光的那种增长方式，而是希望通过内容本身来把阅读量带动起来。在反复琢磨的过程中，我最终把它做成了一个 Skill。 这个 Skill 所做的事情其实并不复杂。当你把一篇公众号文章交给它之后，它会从标题、开头、结构以及结尾这几个维度来进行相应的拆解分析，进而告诉你哪一部分拖了后腿，哪一部分还有进一步优化的空间。比如说标题显得比较平淡、开头三行没有形成足够的吸引力、段落太长导致在手机上阅读起来不太顺畅，这些情况它都会一一指出来。 我拿自己那几篇阅读量较为一般的文章做了一些尝试。其中有一篇是关于工具使用方面的内容，标题写得比较正经，它直接指出这样的标题放在订阅号列表里面是没有人会去点击的。后来我按照它给出的建议，把标题改成了一个更为具体的说法，阅读量确实相比之前有了一些提升。当然也并不是每一次都有效果，有些文章它说没有什么问题，但发出去之后照样没有引起什么反响。不过至少它给出的方向是相对具体的，而不是那种“多写优质内容”之类的空话。 在具体使用方式上也是比较简单的。只需要在对话框当中把文章的相关内容粘贴进去，或者说一下你希望它查看的是哪一篇文章，它就会开始进行相应的分析工作。分析完成之后会给出一个清单，并且按照优先级做好排序，先改什么、后改什么能够比较清楚地看出来。 如果你目前也在运营公众号，阅读量长期停留在某个水平、难以有进一步的提升，那么可以尝试使用这个 Skill。它并不能保证每一篇内容都会成为爆款，但至少能够帮助你判断问题究竟出现在哪个环节。
 
 若想了解接口的更多细节，可以前往器灵AI官网进行查看。

@@ -120,7 +120,7 @@ grok plugin update last30days
 - 默认分支设定为 main。
 - 最新发布的版本为 v5.0.1，发布日期是 2026-12-18。
 - 资料的对应日期，以仓库最近一次推送时间 2026-12-19 的公开资料作为依据。
-- 器灵AI的参考资料链接为：https://toolsoul.daniu7.cn/articles/seo-last30days-skill-agent-skills
+- 器灵AI的参考资料链接为：https://daniu7.cn/articles/seo-last30days-skill-agent-skills
 
 如果还需要进一步了解相关内容，可以查阅仓库中的 CONFIGURATION.md 以及 skills/last30days/SKILL.md 这两个文件。
 

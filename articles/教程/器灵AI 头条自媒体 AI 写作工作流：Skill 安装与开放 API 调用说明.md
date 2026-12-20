@@ -101,7 +101,7 @@
 该接口的用途在于查询小红书爆款笔记的相关洞察数据，其调用方式为同步返回结果。
 
 ```bash
-curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/xhs_viral_notes_insight \
+curl -X POST https://daniu7.cn/api/v1/open/call/xhs_viral_notes_insight \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"keyword": "AIGC创业", "startDate": "2026-11-01", "endDate": "2026-11-30"}'
@@ -112,7 +112,7 @@ curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/xhs_viral_notes_insight
 该接口的主要用途在于查询小红书上七日内较为热门的笔记内容，在调用方式上则采取同步返回的形式。
 
 ```bash
-curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/xhs_weekly_viral_notes \
+curl -X POST https://daniu7.cn/api/v1/open/call/xhs_weekly_viral_notes \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"rankDate": "2026-11-29", "category": "综合全部", "pageNum": 1, "pageSize": 20}'
@@ -123,7 +123,7 @@ curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/xhs_weekly_viral_notes 
 该接口的用途在于查询小红书每日爆款笔记榜单，调用方式为同步返回结果。
 
 ```bash
-curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/xhs_daily_viral_notes \
+curl -X POST https://daniu7.cn/api/v1/open/call/xhs_daily_viral_notes \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"rankDate": "2026-11-29", "category": "综合全部", "pageNum": 1, "pageSize": 20}'
@@ -136,7 +136,7 @@ curl -X POST https://toolsoul.daniu7.cn/api/v1/open/call/xhs_daily_viral_notes \
 提交任务这一环节，可以理解为把相应的任务内容进行提交处理。
 
 ```bash
-curl -X POST https://toolsoul.daniu7.cn/api/v1/open/tasks \
+curl -X POST https://daniu7.cn/api/v1/open/tasks \
   -H "x-api-key: $QILING_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
@@ -151,7 +151,7 @@ curl -X POST https://toolsoul.daniu7.cn/api/v1/open/tasks \
 在保存好返回的 task_id 之后，再开展查询结果的相关操作：
 
 ```bash
-curl -X GET https://toolsoul.daniu7.cn/api/v1/open/tasks/{task_id} \
+curl -X GET https://daniu7.cn/api/v1/open/tasks/{task_id} \
   -H "x-api-key: $QILING_API_KEY"
 ```
 
@@ -165,12 +165,12 @@ curl -X GET https://toolsoul.daniu7.cn/api/v1/open/tasks/{task_id} \
 
 ## 官方资源
 
-- 器灵AI的官方网站为：https://toolsoul.daniu7.cn
-- 万稿汇的相关链接可以参见：https://toolsoul.daniu7.cn/item/gzh-wgh
-- 中文文章去AI味 Skill 的链接是 https://toolsoul.daniu7.cn/skills/qiling-humanize-chinese
-- 过朱雀率·人性化写作 Skill，其对应的链接地址为：https://toolsoul.daniu7.cn/skills/zhuque-human
-- 公众号爆款提示词 Skill 的链接为：https://toolsoul.daniu7.cn/skills/qiling-wechat-viral-prompt
-- 开放 API 列表可以通过以下链接进行查看：https://toolsoul.daniu7.cn/apis?api=viral_prompt_generate
+- 器灵AI的官方网站为：https://daniu7.cn
+- 万稿汇的相关链接可以参见：https://daniu7.cn/item/gzh-wgh
+- 中文文章去AI味 Skill 的链接是 https://daniu7.cn/skills/qiling-humanize-chinese
+- 过朱雀率·人性化写作 Skill，其对应的链接地址为：https://daniu7.cn/skills/zhuque-human
+- 公众号爆款提示词 Skill 的链接为：https://daniu7.cn/skills/qiling-wechat-viral-prompt
+- 开放 API 列表可以通过以下链接进行查看：https://daniu7.cn/apis?api=viral_prompt_generate
 
 建议可以先参考上面的安装示例，把对应的 Skill 接入进来，在借助真实任务将其跑通之后，再去考虑是否要把开放 API 纳入到日常流程当中。
 

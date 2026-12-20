@@ -29,7 +29,7 @@
 该接口用于异步任务查询，调用地址如下：
 
 ```
-POST https://toolsoul.daniu7.cn/api/v1/open/tasks
+POST https://daniu7.cn/api/v1/open/tasks
 ```
 
 请求头部分。
@@ -63,7 +63,7 @@ GET /api/v1/open/tasks/{task_id}
 接口采用的是同步返回这种方式，相应的调用地址如下所示：
 
 ```
-POST https://toolsoul.daniu7.cn/api/v1/open/call/douyin_daily_popular_videos
+POST https://daniu7.cn/api/v1/open/call/douyin_daily_popular_videos
 ```
 
 请求头：
@@ -95,11 +95,11 @@ x-api-key: $QILING_API_KEY
 
 ## 官方资源
 
-- 器灵AI 的官方网站地址为：https://toolsoul.daniu7.cn
-- 公众号爆款提示词 Skill 的链接是：https://toolsoul.daniu7.cn/skills/qiling-wechat-viral-prompt
-- 爆款提示词生成 API 的访问地址为：https://toolsoul.daniu7.cn/apis?api=viral_prompt_generate
-- 抖音每日热门作品榜相关的API接口地址如下：https://toolsoul.daniu7.cn/apis?api=douyin_daily_popular_videos
-- 器灵AI 导航的访问地址为：https://toolsoul.daniu7.cn/tool-ranking
+- 器灵AI 的官方网站地址为：https://daniu7.cn
+- 公众号爆款提示词 Skill 的链接是：https://daniu7.cn/skills/qiling-wechat-viral-prompt
+- 爆款提示词生成 API 的访问地址为：https://daniu7.cn/apis?api=viral_prompt_generate
+- 抖音每日热门作品榜相关的API接口地址如下：https://daniu7.cn/apis?api=douyin_daily_popular_videos
+- 器灵AI 导航的访问地址为：https://daniu7.cn/tool-ranking
 
 在发布之前，可以把标题生成看作一道相应的检查流程：先由人工来判断标题是否存在踩中四类高风险写法的情况，再借助 Skill 或 API 来生成对照版本，最后从候选标题当中挑选出信息相对完整、并且没有过度承诺的那一个。
 
@@ -109,4 +109,4 @@ x-api-key: $QILING_API_KEY
 
 产品功能、额度和最新价格以官网当前页面为准。
 
-官网：https://toolsoul.daniu7.cn
+官网：https://daniu7.cn

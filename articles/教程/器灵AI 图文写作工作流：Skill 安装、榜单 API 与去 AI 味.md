@@ -45,7 +45,7 @@
 接口标识为 `wechat_original_hits_rank`，该标识会随接口调用同步返回。
 
 ```http
-POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_original_hits_rank
+POST https://daniu7.cn/api/v1/open/call/wechat_original_hits_rank
 x-api-key: $QILING_API_KEY
 ```
 
@@ -64,7 +64,7 @@ x-api-key: $QILING_API_KEY
 该接口的标识为 `wechat_reading_growth_rank`，会进行同步返回。
 
 ```http
-POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_reading_growth_rank
+POST https://daniu7.cn/api/v1/open/call/wechat_reading_growth_rank
 x-api-key: $QILING_API_KEY
 ```
 
@@ -81,7 +81,7 @@ x-api-key: $QILING_API_KEY
 接口标识为 `wechat_10w_articles`，该接口在调用时会进行同步返回。
 
 ```http
-POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_10w_articles
+POST https://daniu7.cn/api/v1/open/call/wechat_10w_articles
 x-api-key: $QILING_API_KEY
 ```
 
@@ -100,7 +100,7 @@ x-api-key: $QILING_API_KEY
 接口标识 `viral_prompt_generate` 主要用于对异步任务进行相应的查询操作。
 
 ```http
-POST https://toolsoul.daniu7.cn/api/v1/open/tasks
+POST https://daniu7.cn/api/v1/open/tasks
 x-api-key: $QILING_API_KEY
 ```
 
@@ -133,11 +133,11 @@ GET /api/v1/open/tasks/{task_id}
 ## 官方资源
 
 - 器灵AI的官网地址为：
-- 万稿汇：https://toolsoul.daniu7.cn/item/gzh-wgh
-- 公众号原创爆款榜 Skill 的访问地址为：https://toolsoul.daniu7.cn/skills/qiling-wechat-original-viral-rank
-- 公众号阅读增长榜这个 Skill 的链接地址为：https://toolsoul.daniu7.cn/skills/qiling-wechat-reading-growth-rank
-- 公众号10W+文章 Skill 的链接是：https://toolsoul.daniu7.cn/skills/qiling-wechat-10w-plus-articles
-- 公众号爆款提示词 Skill 的链接为：https://toolsoul.daniu7.cn/skills/qiling-wechat-viral-prompt
+- 万稿汇：https://daniu7.cn/item/gzh-wgh
+- 公众号原创爆款榜 Skill 的访问地址为：https://daniu7.cn/skills/qiling-wechat-original-viral-rank
+- 公众号阅读增长榜这个 Skill 的链接地址为：https://daniu7.cn/skills/qiling-wechat-reading-growth-rank
+- 公众号10W+文章 Skill 的链接是：https://daniu7.cn/skills/qiling-wechat-10w-plus-articles
+- 公众号爆款提示词 Skill 的链接为：https://daniu7.cn/skills/qiling-wechat-viral-prompt
 
 开放 API 文档可以在官网的 API 页面进行查看，在调用的时候需要使用 `x-api-key` 请求头。
 

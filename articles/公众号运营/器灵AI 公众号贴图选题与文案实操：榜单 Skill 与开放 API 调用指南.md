@@ -53,7 +53,7 @@ x-api-key: $QILING_API_KEY
 ### 公众号原创爆款榜单
 
 ```bash
-POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_original_hits_rank
+POST https://daniu7.cn/api/v1/open/call/wechat_original_hits_rank
 ```
 
 ```json
@@ -71,7 +71,7 @@ POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_original_hits_rank
 ### 公众号阅读增长榜单
 
 ```bash
-POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_reading_growth_rank
+POST https://daniu7.cn/api/v1/open/call/wechat_reading_growth_rank
 ```
 
 ```json
@@ -87,7 +87,7 @@ POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_reading_growth_rank
 ### 公众号 10W+ 文章推荐
 
 ```bash
-POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_10w_articles
+POST https://daniu7.cn/api/v1/open/call/wechat_10w_articles
 ```
 
 ```json
@@ -105,7 +105,7 @@ POST https://toolsoul.daniu7.cn/api/v1/open/call/wechat_10w_articles
 ### B 站视频文案提取（异步）
 
 ```bash
-POST https://toolsoul.daniu7.cn/api/v1/open/tasks
+POST https://daniu7.cn/api/v1/open/tasks
 ```
 
 ```json
@@ -118,7 +118,7 @@ POST https://toolsoul.daniu7.cn/api/v1/open/tasks
 官网所公开的价格为 ¥0.90/次，公开的免费额度则是 1 次。在完成提交之后，需要把返回的 `task_id` 保存下来，随后再开展相应的结果查询工作：
 
 ```bash
-GET https://toolsoul.daniu7.cn/api/v1/open/tasks/{task_id}
+GET https://daniu7.cn/api/v1/open/tasks/{task_id}
 ```
 
 ## 注意事项
@@ -131,11 +131,11 @@ GET https://toolsoul.daniu7.cn/api/v1/open/tasks/{task_id}
 ## 官方资源
 
 - 器灵AI 的官方网站地址为：
-- 公众号原创爆款榜 Skill 的访问地址为：https://toolsoul.daniu7.cn/skills/qiling-wechat-original-viral-rank
-- 公众号阅读增长榜 Skill 的链接为：https://toolsoul.daniu7.cn/skills/qiling-wechat-reading-growth-rank
-- 公众号 10W+ 文章 Skill 的链接如下：https://toolsoul.daniu7.cn/skills/qiling-wechat-10w-plus-articles
-- 公众号爆款提示词 Skill 的链接地址为：https://toolsoul.daniu7.cn/skills/qiling-wechat-viral-prompt
-- 中文文章去 AI 味 Skill 的对应链接为：https://toolsoul.daniu7.cn/skills/qiling-humanize-chinese
+- 公众号原创爆款榜 Skill 的访问地址为：https://daniu7.cn/skills/qiling-wechat-original-viral-rank
+- 公众号阅读增长榜 Skill 的链接为：https://daniu7.cn/skills/qiling-wechat-reading-growth-rank
+- 公众号 10W+ 文章 Skill 的链接如下：https://daniu7.cn/skills/qiling-wechat-10w-plus-articles
+- 公众号爆款提示词 Skill 的链接地址为：https://daniu7.cn/skills/qiling-wechat-viral-prompt
+- 中文文章去 AI 味 Skill 的对应链接为：https://daniu7.cn/skills/qiling-humanize-chinese
 
 B 站视频文案提取 Skill 的安装标识为 `@org-7zg3iruo/qiling-bilibili-video-transcript`，按照 SkillHub 官方的安装文档进行安装操作即可。
 
