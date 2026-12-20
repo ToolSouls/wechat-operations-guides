@@ -58,12 +58,14 @@
 - [AI降低游戏开发门槛后，发行与筛选能力为何更稀缺：2026游戏产业年会数据解读](<./articles/资讯/AI降低游戏开发门槛后，发行与筛选能力为何更稀缺：2026游戏产业年会数据解读.md>)
   - 根据36氪的相关报道，2026年度中国游戏产业年会于12月18日在上海徐汇西岸国际会展中心举办。在会议进行的过程中，中国音像与数字出版协会游戏出版工作委员会…
 
-### 部署教程（2）
+### 部署教程（3）
 
 - [career-ops 部署教程：npx 初始化与 Docker Compose 运行本地 AI 求职代理](<./articles/部署教程/career-ops 部署教程：npx 初始化与 Docker Compose 运行本地 AI 求职代理.md>)
   - career-ops 是一个开源的 AI 求职代理，能够在 Claude Code、Codex 这类本地 AI CLI 环境中运行起来。它会依据你的 CV…
 - [last30days-skill 部署指南：Agent Skills 安装与配置](<./articles/部署教程/last30days-skill 部署指南：Agent Skills 安装与配置.md>)
   - last30days-skill 是一个用 Python 编写的 AI Agent 技能，主要用于在 Reddit、X、YouTube、TikTok、Hac…
+- [nanobot 部署指南：Docker Compose 与本地安装方式](<./articles/部署教程/nanobot 部署指南：Docker Compose 与本地安装方式.md>)
+  - nanobot 是由 HKUDS 开源的一个轻量级个人 AI 代理工作区，在使用的过程中支持通过浏览器 WebUI、终端 TUI 以及多种聊天应用来进行访问…
 
 ## 如何新增文章
 
