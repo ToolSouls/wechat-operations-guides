@@ -68,8 +68,10 @@
 - [赛迪顾问预计2027年中国AI核心产业规模约2.1万亿元：结构占比与趋势判断](<./articles/资讯/赛迪顾问预计2027年中国AI核心产业规模约2.1万亿元：结构占比与趋势判断.md>)
   - 根据36氪转载新浪财经的相关报道，赛迪顾问方面预计，到2027年，中国人工智能核心产业的规模大约会达到2.1万亿元。该报道所关注的并不仅仅是总量层面，还涉及…
 
-### 部署教程（3）
+### 部署教程（4）
 
+- [MoneyPrinterTurbo 部署指南：Docker Compose、GHCR 镜像与本地构建](<./articles/部署教程/MoneyPrinterTurbo 部署指南：Docker Compose、GHCR 镜像与本地构建.md>)
+  - MoneyPrinterTurbo 是一个开源的 AI 短视频生成工具，采用 Python 编写，能够依据视频主题或关键词自动完成脚本生成、素材匹配、字幕与…
 - [career-ops 部署教程：npx 初始化与 Docker Compose 运行本地 AI 求职代理](<./articles/部署教程/career-ops 部署教程：npx 初始化与 Docker Compose 运行本地 AI 求职代理.md>)
   - career-ops 是一个开源的 AI 求职代理，能够在 Claude Code、Codex 这类本地 AI CLI 环境中运行起来。它会依据你的 CV…
 - [last30days-skill 部署指南：Agent Skills 安装与配置](<./articles/部署教程/last30days-skill 部署指南：Agent Skills 安装与配置.md>)
